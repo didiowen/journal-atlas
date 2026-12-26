@@ -2,7 +2,7 @@
 
 更新日期：2026-12-25（PST）。分支：`add-infectious-diseases`。
 
-本分支新增 23 本感染症與移植期刊。其中 14 本有出版社官網的投稿資料，9 本的條目目前只有 OpenAlex 基本資料。
+本分支新增 23 本感染症與移植期刊。其中 15 本有出版社官網的投稿資料，8 本的條目目前只有 OpenAlex 基本資料。
 
 ## 一、官網資料還沒查到（3 本）
 
@@ -14,13 +14,12 @@
 | European Journal of Clinical Microbiology & Infectious Diseases | `european-journal-of-clinical-microbiology-and-infectious-diseases.md` |
 | Infection | `infection.md` |
 
-## 二、已查到、還沒寫進條目（6 本）
+## 二、已查到、還沒寫進條目（5 本）
 
-查閱日期 2026-12-26 UTC，金額未稅。「未載明」表示該次查閱未見上限。除 Lancet Infectious Diseases 的字數、摘要、文獻、圖表外，以下數字來自另一次代查的回報，寫進條目前請打開網址逐項核對。
+查閱日期 2026-12-26 UTC，金額未稅。「未載明」表示該次查閱未見上限。以下數字來自另一次代查的回報，寫進條目前請打開網址逐項核對。
 
 | 期刊 | 字數 | 摘要 | 圖表 | 文獻 | 費用 | 來源 |
 |---|---|---|---|---|---|---|
-| Lancet Infectious Diseases | 3,500（RCT 4,500），只計正文 | 250 | 未載明 | 30 | APC USD 8,810，可走訂閱制 | [投稿須知 PDF](https://www.thelancet.com/pb-assets/Lancet/authors/tlid-info-for-authors.pdf)（August 2026 版）、[open access](https://www.thelancet.com/open-access) |
 | Antimicrobial Agents and Chemotherapy | 未載明 | 250 | 未載明 | 未載明 | APC 0，頁面費每頁 USD 131–233 | [ASM fees](https://journals.asm.org/publication-fees) |
 | Journal of Clinical Microbiology | 3,000（不含摘要、方法、文獻、圖表） | 250 | 未載明 | 未載明 | APC 0，頁面費每頁 USD 131–233 | [ASM fees](https://journals.asm.org/publication-fees) |
 | Mycoses | 未載明 | 少於 250 | 未載明 | 未載明 | APC USD 3,520，不能走訂閱制 | [Wiley](https://onlinelibrary.wiley.com/page/journal/14390507/homepage/fundedaccess.html) |
@@ -35,6 +34,8 @@
 |---|---|---|
 | Open Forum Infectious Diseases | APC USD 4,448 | [OUP charges](https://academic.oup.com/pages/open-research/open-access/charges-licences-and-self-archiving) |
 | Journal of Antimicrobial Chemotherapy | APC GBP 3,132，可免費走訂閱制 | 同上 |
+
+Lancet Infectious Diseases 已依投稿須知 PDF 寫入條目；APC 欄仍是 OpenAlex 的 USD 8,810，待打開 [open access](https://www.thelancet.com/open-access) 頁面核對後改引官網。
 
 ## 四、寫入條目時
 

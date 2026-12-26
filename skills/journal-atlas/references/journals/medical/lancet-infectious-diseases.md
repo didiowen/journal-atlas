@@ -5,8 +5,8 @@
 
 > **Last verified**: 2026-12-25
 > **Maintainer**: @didiowen
-> **Evidence basis**: AI-researched, overall signal_quality **1/5** — no official author page could be read on 2026-12-25; blank fields are unresearched or unreadable, not absent rules; no first-hand reports and no research pass on reviewer culture. See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
-> **Note**: Partial entry. No facts collected. The ScienceDirect guide only points to The Lancet website; its OA-options page is 'Page not found'; thelancet.com/laninf/for-authors showed a Cloudflare human-verification check, which was not attempted. author_guidelines_url is the ScienceDirect stub that was read.
+> **Evidence basis**: AI-researched, overall signal_quality **1/5** — selected submission facts read on 2026-12-25 from the official Information for Authors PDF (August 2026); blank fields are unresearched or unreadable, not absent rules; no first-hand reports and no research pass on reviewer culture. See [SEED_DATA_QUALITY.md](../../../../../SEED_DATA_QUALITY.md).
+> **Note**: Partial entry. No figure/table limit is stated for Articles. The PDF was downloaded by the maintainer in a browser. The APC remains the OpenAlex figure because the open-access page it points to was not read for this entry.
 > **Auto-populated from**: OpenAlex Sources API (CC0). See `scripts/import_openalex.py`.
 
 ---
@@ -21,7 +21,7 @@
 | **ISSN (Online)** | 1474-4457 |
 | **Founded** | *(pending)* |
 | **URL** | https://www.journals.elsevier.com/the-lancet-infectious-diseases |
-| **Author Guidelines** | https://www.sciencedirect.com/journal/the-lancet-infectious-diseases/publish/guide-for-authors |
+| **Author Guidelines** | https://www.thelancet.com/pb-assets/Lancet/authors/tlid-info-for-authors.pdf |
 | **Society / Association** | *(pending)* |
 | **Editorial Board Location** | NL |
 | **Submission Languages** | *(pending)* |
@@ -71,7 +71,7 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Type** | *(pending)* |
+| **Type** | Single-anonymised; in-house editorial assessment first, then at least two reviewers and a statistician for research papers ([source](https://www.thelancet.com/pb-assets/Lancet/authors/tlid-info-for-authors.pdf), read 2026-12-25) |
 | **Transferable / Cascade?** | *(pending)* |
 | **Reviewer reports published?** | *(pending)* |
 | **Typical R+R rounds** | *(pending)* |
@@ -81,27 +81,26 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Has journal-specific AI policy?** | *(pending)* |
+| **Has journal-specific AI policy?** | See summary |
 | **Explicit permission gate?** | *(pending)* |
 | **Leniency (1-5)** | *(pending)* |
-| **Summary** | *(pending)* |
-| **AI help with writing** | Not known; part of the rules could not be read ([source](https://openalex.org/S23772524), read 2026-12-25) |
-| **Source URL** | *(pending)* |
+| **Summary** | Authors must disclose AI tool use in manuscript preparation in a separate AI declaration statement (tool name and version, purpose, extent of oversight); basic grammar, spelling and punctuation checks need no declaration; AI may not be listed as an author ([source](https://www.thelancet.com/pb-assets/Lancet/authors/tlid-info-for-authors.pdf), read 2026-12-25) |
+| **Source URL** | https://www.thelancet.com/pb-assets/Lancet/authors/tlid-info-for-authors.pdf |
 
 ### Preprint Policy
 
 | Stage | Allowed? | Notes |
 |-------|----------|-------|
-| Pre-submission | *(pending)* | |
+| Pre-submission | Yes | A preprint does not conflict with submission ([source](https://www.thelancet.com/pb-assets/Lancet/authors/tlid-info-for-authors.pdf), read 2026-12-25) |
 | Under review | *(pending)* | |
-| Post-acceptance (AAM) | *(pending)* | Embargo: __ months |
+| Post-acceptance (AAM) | Yes | Any repository 6 months after publication (green open access) ([source](https://www.thelancet.com/pb-assets/Lancet/authors/tlid-info-for-authors.pdf), read 2026-12-25) |
 | Version of Record | *(pending)* | |
 
 ### Open Access
 
 | Aspect | Detail |
 |--------|--------|
-| **Model** | Hybrid (subscription with OA option) — third-party (OpenAlex) ([source](https://api.openalex.org/sources/S23772524), read 2026-12-25) |
+| **Model** | Hybrid: gold open access or subscription with green open access ([source](https://www.thelancet.com/pb-assets/Lancet/authors/tlid-info-for-authors.pdf), read 2026-12-25) |
 | **APC (if OA chosen)** | $8810 — third-party (OpenAlex) ([source](https://api.openalex.org/sources/S23772524), read 2026-12-25) |
 | **Read & Publish agreements** | *(pending)* |
 
@@ -111,12 +110,12 @@
 
 | Aspect | Detail |
 |--------|--------|
-| **Article types accepted** | *(pending)* |
-| **Word limit** | *(pending)* |
+| **Article types accepted** | Articles, Comment, Correspondence, Newsdesk, Media Watch, Reviews, Historical Reviews, Personal Views, Grand Rounds, Clinical Pictures, Commissions, Series ([source](https://www.thelancet.com/pb-assets/Lancet/authors/tlid-info-for-authors.pdf), read 2026-12-25) |
+| **Word limit** | 3500 words for Articles (4500 for randomised controlled trials); the count is for the manuscript text only ([source](https://www.thelancet.com/pb-assets/Lancet/authors/tlid-info-for-authors.pdf), read 2026-12-25) |
 | **Word limit negotiability** | *(pending)* |
-| **Abstract limit** | *(pending)* |
-| **Reference limit** | *(pending)* |
-| **Supplementary material** | *(pending)* |
+| **Abstract limit** | 250 words, semistructured summary in five paragraphs (Background, Methods, Findings, Interpretation, Funding) ([source](https://www.thelancet.com/pb-assets/Lancet/authors/tlid-info-for-authors.pdf), read 2026-12-25) |
+| **Reference limit** | 30 for Articles ([source](https://www.thelancet.com/pb-assets/Lancet/authors/tlid-info-for-authors.pdf), read 2026-12-25) |
+| **Supplementary material** | One PDF with a table of contents and numbered pages; peer reviewed ([source](https://www.thelancet.com/pb-assets/Lancet/authors/tlid-info-for-authors.pdf), read 2026-12-25) |
 | **Figure/Table limits** | *(pending)* |
 
 ---
@@ -213,7 +212,7 @@
 | **IRB requirement strictness** | *(pending)* |
 | **Single-author acceptance** | *(pending)* |
 | **Independent scholar friendliness** | *(pending)* |
-| **Data transparency requirement** | *(pending)* |
+| **Data transparency requirement** | Research Articles must include a data sharing statement ([source](https://www.thelancet.com/pb-assets/Lancet/authors/tlid-info-for-authors.pdf), read 2026-12-25) |
 | **OPSEC compatibility** | *(pending)* |
 
 ---
@@ -252,3 +251,4 @@
 |------|--------|----|
 | 2026-12-25 | Initial entry (auto-populated from OpenAlex; structural fields only) | import_openalex.py |
 | 2026-12-25 | Infectious diseases batch: OpenAlex import plus 0 submission facts read from official pages; the rest is pending. | AI-assisted (maintainer-directed) |
+| 2026-12-25 | Submission facts added from the official Information for Authors PDF. | AI-assisted (maintainer-directed) |
